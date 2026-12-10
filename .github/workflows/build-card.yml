@@ -1,0 +1,35 @@
+name: Build profile card
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 3 * * *"   # every day, 05:23 South Africa time
+  workflow_dispatch:         # adds a "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-card
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch stats and render SVGs
+        env:
+          # Optional: add a personal access token as the repo secret ACCESS_TOKEN
+          # to include private repos. Without it, public stats are used.
+          GH_TOKEN: ${{ secrets.ACCESS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python3 build_card.py --fetch
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dark_mode.svg light_mode.svg stats.json
+          git diff --cached --quiet || { git commit -m "Update profile card"; git push; }

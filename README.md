@@ -1,94 +1,22 @@
-# Hi, I'm Mayurin 👋  
+<a href="https://github.com/Mayurin-C/Mayurin-C">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mayurin-C/Mayurin-C/main/dark_mode.svg">
+    <img alt="Mayurin Chetty: networking, infrastructure and security. Homelab with MikroTik RB2011, Raspberry Pi 4 Pi-hole and Ubuntu Server. CCNA, CompTIA A+, Network+, Security+." src="https://raw.githubusercontent.com/Mayurin-C/Mayurin-C/main/light_mode.svg">
+  </picture>
+</a>
 
-**Building secure, scalable, and high‑availability IT infrastructure**  
+<p align="center">
+  <a href="https://www.credly.com/badges/4b176f5c-5001-4965-89cd-868f8d45e033/public_url"><img alt="Cisco CCNA" src="https://img.shields.io/badge/Cisco-CCNA-1BA0D7?style=flat-square&logo=cisco&logoColor=white&labelColor=161b22"></a>
+  <a href="https://www.credly.com/badges/31798663-824b-4f31-8aee-8d44a3c292b2/public_url"><img alt="Cisco Network Defense" src="https://img.shields.io/badge/Cisco-Network_Defense-1BA0D7?style=flat-square&logo=cisco&logoColor=white&labelColor=161b22"></a>
+  <a href="https://www.credly.com/badges/cc8bc61b-cc0f-43f1-8550-2698e485bda6/public_url"><img alt="CompTIA Security+" src="https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square&labelColor=161b22"></a>
+  <a href="https://www.credly.com/badges/472f0f1b-bf1a-4b40-9a96-7b67edafd8bf/public_url"><img alt="CompTIA Network+" src="https://img.shields.io/badge/CompTIA-Network%2B-C8202F?style=flat-square&labelColor=161b22"></a>
+  <a href="https://www.credly.com/badges/1630a22a-83b7-480f-a668-07e0ec7e5c4c/public_url"><img alt="CompTIA A+" src="https://img.shields.io/badge/CompTIA-A%2B-C8202F?style=flat-square&labelColor=161b22"></a>
+  <a href="https://www.credly.com/badges/b8b69abb-caf7-467b-84de-b5b564b5c75d/public_url"><img alt="CompTIA Secure Infrastructure Specialist" src="https://img.shields.io/badge/CompTIA-CSIS-C8202F?style=flat-square&labelColor=161b22"></a>
+  <a href="https://www.credly.com/badges/3989b8ca-36db-4386-ac71-36b420119a93/public_url"><img alt="CompTIA IT Operations Specialist" src="https://img.shields.io/badge/CompTIA-CIOS-C8202F?style=flat-square&labelColor=161b22"></a>
+  <a href="https://www.credly.com/badges/68ee2f7b-f4ee-4a70-9b4a-c408fbe4946e/public_url"><img alt="Microsoft MCSA" src="https://img.shields.io/badge/Microsoft-MCSA-0078D4?style=flat-square&labelColor=161b22"></a>
+  <a href="https://www.credly.com/badges/27c9b29b-cdc9-47a0-889b-b2df449b8c1b/public_url"><img alt="Fortinet Cybersecurity" src="https://img.shields.io/badge/Fortinet-Cybersecurity-EE3124?style=flat-square&logo=fortinet&logoColor=white&labelColor=161b22"></a>
+</p>
 
----
-
-💫 About Me:
-🚀 What I’m Working On
-> 🏗 **Building a GitHub portfolio** to showcase my practical labs and projects in:
-- 🌐 **Networking:** Cisco, Firewalls
-- 🖥 **Virtualization:** VMware, KVM
-- 🏠 **Self-Hosted Solutions:** Raspberry Pi, Cloud platforms
-
----
-
-🤝 Looking to Collaborate On
-> 🛠 **Networking labs, homelab infrastructure projects**, and:
-- 🔐 **Open-source tools for** **cybersecurity**
-- ⚡ **Automation & Cloud** **environment projects**
-
----
-
-🆘 Looking for Help With
-> 🎨 **Improving the **visual presentation** of my GitHub repos**  
-> 🌍 **Contributing to** **community-driven networking projects**  
-> ⚙️ **Fine-tuning **DevOps skills** using CI/CD & Infrastructure-as-Code**
-
----
-
-📚 Currently Learning
-> 📡 **Advanced Networking Protocols**  
-> 🐳 **Containerization:** Docker & Kubernetes  
-> 🔒 **Emerging Tech:** Zero Trust, SD-WAN through real-world **homelab deployments** & certifications
-
----
-
-💬 Ask Me About
-> 🖧 **Cisco Configurations, VLANs, LACP**  
-> 🔍 **Network Troubleshooting** 
-> 🛡 **Pi-hole, Linux Networking**  
-> 🏗 **Setting up your **own homelab from scratch**
-
-# 💻 Tech Stack:
-![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white) ![Wireguard](https://img.shields.io/badge/wireguard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Ubiquiti](https://img.shields.io/badge/ubiquiti-%230559C9.svg?style=for-the-badge&logo=ubiquiti&logoColor=white) ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=for-the-badge&logo=inkscape&logoColor=080A13) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Pi-Hole](https://img.shields.io/badge/pihole-%2396060C.svg?style=for-the-badge&logo=pi-hole&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Mayurin&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Mayurin&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
----
-[![](https://visitcount.itsvg.in/api?id=Mayurin&icon=5&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
----
-
-## 🚀 Skills & Tools  
-
-**Networking & Infrastructure**  
-![Cisco](https://img.shields.io/badge/Cisco-Networking-blue?logo=cisco&logoColor=white)  
-![VLAN](https://img.shields.io/badge/VLANs-Config-green)  
-![Switching](https://img.shields.io/badge/Switching-L2/L3-orange)  
-![Routing](https://img.shields.io/badge/Routing-OSPF/EIGRP-red)  
-
-**Servers & Virtualization**  
-![Windows Server](https://img.shields.io/badge/Windows%20Server-2019/2022-0078D6?logo=windows&logoColor=white)  
-![Linux](https://img.shields.io/badge/Linux-Ubuntu/CentOS-yellow?logo=linux&logoColor=white)  
-![VMware](https://img.shields.io/badge/VMware-ESXi-gray?logo=vmware&logoColor=white)  
-![Veeam](https://img.shields.io/badge/Veeam-Backup-green?logo=veeam&logoColor=white)  
-
-**Security & Management**  
-![Active Directory](https://img.shields.io/badge/Active%20Directory-Management-blue)  
-![Group Policy](https://img.shields.io/badge/Group%20Policy-Secure-lightblue)  
-
----
-
-## 📜 Certifications  
-
-[![CCNA](https://img.shields.io/badge/Cisco-CCNA-blue?logo=cisco&logoColor=white)](https://www.credly.com/badges/4b176f5c-5001-4965-89cd-868f8d45e033/public_url)  
-[![Cisco Network Defense](https://img.shields.io/badge/Cisco-Network_Defense-blue?logo=cisco&logoColor=white)](https://www.credly.com/badges/31798663-824b-4f31-8aee-8d44a3c292b2/public_url)  
-[![Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?logo=comptia&logoColor=white)](https://www.credly.com/badges/cc8bc61b-cc0f-43f1-8550-2698e485bda6/public_url)  
-[![Network+](https://img.shields.io/badge/CompTIA-Network%2B-orange?logo=comptia&logoColor=white)](https://www.credly.com/badges/472f0f1b-bf1a-4b40-9a96-7b67edafd8bf/public_url)  
-[![A+](https://img.shields.io/badge/CompTIA-A%2B-blue?logo=comptia&logoColor=white)](https://www.credly.com/badges/1630a22a-83b7-480f-a668-07e0ec7e5c4c/public_url)  
-[![Secure Infrastructure Specialist](https://img.shields.io/badge/CompTIA-CSIS-green?logo=comptia&logoColor=white)](https://www.credly.com/badges/b8b69abb-caf7-467b-84de-b5b564b5c75d/public_url)  
-[![IT Operations Specialist](https://img.shields.io/badge/CompTIA-CIOS-lightblue?logo=comptia&logoColor=white)](https://www.credly.com/badges/3989b8ca-36db-4386-ac71-36b420119a93/public_url)  
-[![Fortinet](https://img.shields.io/badge/Fortinet-Cybersecurity-green?logo=fortinet&logoColor=white)](https://www.credly.com/badges/27c9b29b-cdc9-47a0-889b-b2df449b8c1b/public_url)  
-[![MCSA](https://img.shields.io/badge/Microsoft-MCSA-0078D6?logo=microsoft&logoColor=white)](https://www.credly.com/badges/68ee2f7b-f4ee-4a70-9b4a-c408fbe4946e/public_url)  
-
----
-
-## 🌐 Connect with Me  
-📩 **Email:** [mayurinchetty@gmail.com](mailto:mayurinchetty@gmail.com)  
-💼 **LinkedIn:** [linkedin.com/in/mayurin-chetty-0214031b7](https://linkedin.com/in/mayurin-chetty-0214031b7)  
+<p align="center">
+  <sub>certifications verified on Credly &nbsp;·&nbsp; card rebuilt daily by <a href="build_card.py">build_card.py</a></sub>
+</p>
