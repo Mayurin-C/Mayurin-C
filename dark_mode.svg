@@ -72,7 +72,7 @@ text, tspan {white-space: pre;}
 <text fill="#c9d1d9">
 <tspan x="353.8" y="30"><tspan class="head">mayurin</tspan>@<tspan class="head">chetty</tspan> <tspan class="rule">─────────────────────────────────────────────</tspan></tspan>
 <tspan x="353.8" y="50"><tspan class="dots">. </tspan><tspan class="key">OS</tspan>:<tspan class="dots"> ...... </tspan><tspan class="value">macOS, Ubuntu Server, RouterOS, Raspberry Pi OS</tspan></tspan>
-<tspan x="353.8" y="70"><tspan class="dots">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="dots"> ................................................ </tspan><tspan class="value">—</tspan></tspan>
+<tspan x="353.8" y="70"><tspan class="dots">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="dots"> ......................... </tspan><tspan class="value">1 year, 4 months, 5 days</tspan></tspan>
 <tspan x="353.8" y="90"><tspan class="dots">. </tspan><tspan class="key">Host</tspan>:<tspan class="dots"> .......... </tspan><tspan class="value">Homelab: MikroTik RB2011 + Raspberry Pi 4</tspan></tspan>
 <tspan x="353.8" y="110"><tspan class="dots">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="dots"> ............ </tspan><tspan class="value">Networking, Infrastructure &amp; Security</tspan></tspan>
 <tspan x="353.8" y="130"><tspan class="dots">. </tspan><tspan class="key">IDE</tspan>:<tspan class="dots"> ................ </tspan><tspan class="value">WinBox, VS Code, Cisco Packet Tracer</tspan></tspan>
@@ -90,8 +90,8 @@ text, tspan {white-space: pre;}
 <tspan x="353.8" y="410"><tspan class="dots">. </tspan><tspan class="key">Email</tspan>:<tspan class="dots"> ........................... </tspan><tspan class="value">mayurinchetty@gmail.com</tspan></tspan>
 <tspan x="353.8" y="430"><tspan class="dots">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="dots"> ....................... </tspan><tspan class="value">mayurin-chetty-0214031b7</tspan></tspan>
 <tspan x="353.8" y="470">- GitHub Stats <tspan class="rule">─────────────────────────────────────────────</tspan></tspan>
-<tspan x="353.8" y="490"><tspan class="dots">. </tspan><tspan class="key">Repos</tspan>:<tspan class="dots"> ..... </tspan><tspan class="value">6</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value">6</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="dots"> ............... </tspan><tspan class="value">—</tspan></tspan>
-<tspan x="353.8" y="510"><tspan class="dots">. </tspan><tspan class="key">Commits</tspan>:<tspan class="dots"> .................. </tspan><tspan class="value">125</tspan> | <tspan class="key">Followers</tspan>:<tspan class="dots"> ........... </tspan><tspan class="value">—</tspan></tspan>
+<tspan x="353.8" y="490"><tspan class="dots">. </tspan><tspan class="key">Repos</tspan>:<tspan class="dots"> ..... </tspan><tspan class="value">6</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value">6</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="dots"> ............... </tspan><tspan class="value">0</tspan></tspan>
+<tspan x="353.8" y="510"><tspan class="dots">. </tspan><tspan class="key">Commits</tspan>:<tspan class="dots"> .................. </tspan><tspan class="value">125</tspan> | <tspan class="key">Followers</tspan>:<tspan class="dots"> ........... </tspan><tspan class="value">2</tspan></tspan>
 <tspan x="353.8" y="530"><tspan class="dots">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="dots"> ............... </tspan><tspan class="value">5,836</tspan> ( <tspan class="add">10,885</tspan><tspan class="add">++</tspan>, <tspan class="del">5,049</tspan><tspan class="del">--</tspan> )</tspan>
 </text>
 </svg>
